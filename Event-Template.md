@@ -9,3 +9,7 @@
 * Decred members attending:
 * Community involvement opportunities:
 * Estimated daily attendance:
+
+
+_To do:_
+1. Provide instructions for where to paste completed templates. Most likely it will be directly used by contributors to update the Wiki.
