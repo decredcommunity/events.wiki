@@ -33,11 +33,15 @@ Please provide feedback to @vj on Slack on the following proposed structure
     * Events by country
         * Event entry (using event template)
 * [WIKI] Event template (for individual event entries)
+* [WIKI] Best practice 
 * [REPO] Event-Logs
     * EventX.md (write ups of individual events)
 * [REPO] Event-Photos (photos from previous events organised in folders named after the event and its date - e.g. Blockchain Expo London April 2018)
 
+### Permissions & Collaboration
+I've structured in this way so that a core team of collaborators can keep the Wiki updated with upcoming events.
 
+Anyone can then submit pull requests to the code repo with event logs and photos which will be reviewed and merged by one of the collaborators. 
 
 
 
