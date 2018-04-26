@@ -3,23 +3,28 @@ A short overview of events in which Decred is participating over the next 12 mon
 
 
 ## Europe
-###United Kingdom
-###Netherlands
-###France
-###Germany
+
+### United Kingdom
+
+### Netherlands
+
+### France
+
+### Germany
+
 
 ## North America
-###Canada
-###USA
+### Canada
+### USA
 
 ## South America
-###Brazil
-###Mexico
-###Venezuela
+### Brazil
+### Mexico
+### Venezuela
 
 ## Asia
-###China
-###India
+### China
+### India
 
 
 ## Africa
