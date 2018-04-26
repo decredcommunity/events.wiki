@@ -33,5 +33,4 @@ Decred members attending:
 
 Community involvement opportunities:
 
-Estimated daily attendance:
-`
+Estimated daily attendance:`
