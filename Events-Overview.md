@@ -27,37 +27,11 @@ Luke will be discussing Decred and how governance is a real issue to resolve. [A
 
 ***
 
-## May 2018
+## June 2018
+## July 2018
+## August 2018
+## September 2018
+## October 2018
+## Novmber 2018
+## December 2018
 
-
-## Europe
-
-### United Kingdom
-
-### Netherlands
-
-### France
-
-### Germany
-
-
-## North America
-### Canada
-### USA
-
-## South America
-### Brazil
-### Mexico
-### Venezuela
-
-## Asia
-### China
-### India
-
-
-## Africa
-
-## Australia
-
-## Antarctica
-(")> 🐧
