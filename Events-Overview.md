@@ -17,6 +17,7 @@ Decred members attending:
 ### Madison Blockchain Meetup 
 
 **21st May 2018 (7PM), Madison WI.**
+
 Luke will be discussing Decred and how governance is a real issue to resolve. [Awaiting event-specific link](https://www.meetup.com/Madison-Blockchain/events/past/).
 
 Decred Participation: @lukebp giving a talk
