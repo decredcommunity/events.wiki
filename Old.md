@@ -6,7 +6,7 @@ Welcome! You probably want to do one of the following:
 
 [View logs for past events](https://github.com/heyvj/Decred-Events/tree/master/Event-Logs)
 
-[Add an event Decred is participating in to this repo](https://github.com/heyvj/Decred-Events/wiki/Event-Template)
+[Add an event Decred is participating in to this repo](https://github.com/heyvj/decred-events/wiki/Submit-an-Event)
 
 
 ## Objectives
