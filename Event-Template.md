@@ -1,4 +1,5 @@
-### Use the following structure when submitting new events to the Decred Events wiki. 
+### Submit an event to be added here
+[Create a new issue](https://github.com/heyvj/decred-events/issues/new) with the following template information pre-filled and we will add your event to the repo.
 
 * Event Name: include location
 * Event Website:
@@ -10,6 +11,3 @@
 * Community involvement opportunities:
 * Estimated daily attendance:
 
-
-_To do:_
-1. Provide instructions for where to paste completed templates. Most likely it will be directly used by contributors to update the Wiki.
