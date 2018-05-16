@@ -1,8 +1,8 @@
 ![decred_logo](https://www.decred.org/content/images/logo.svg)
 
-[Events Overview](https://github.com/heyvj/decred-events/wiki/Events-Overview)
+[Upcoming Events](https://github.com/heyvj/decred-events/wiki/Upcoming-Events)
 
-[Best Practices Overview](https://github.com/heyvj/decred-events/wiki/Events-Overview)
+[Best Practices Overview](https://github.com/heyvj/decred-events/wiki/Best-Practices)
 
 [Event Submission Template](https://github.com/heyvj/decred-events/wiki/Submit-an-Event)
 
