@@ -6,7 +6,7 @@ A short overview of events in which Decred is participating over the next 12 mon
 | **Consensus 2018**     | 14-16 May | New York, USA |  Expo  |  Booth and Speaker  |  [Discuss Consensus 2018](https://github.com/heyvj/decred-events/issues/2)  |
 | **Madison Blockchain Meetup**   | 21 May 7PM      |   Madison WI, USA |  Meetup  |  @lukebp is speaking  |  Luke will be discussing Decred and how governance is a real issue to resolve. [Event Info](https://www.meetup.com/Madison-Blockchain/events/250630698/).  |
 | **Campus Party Bahia** | 19 May 3PM    |    Bahia, Brazil  |  Expo  | @girino and @rhama are speaking |  Introducing Decred, talking about governance and teaching how to perform atomic swaps [Event Info](http://brasil.campus-party.org/cpbahia/agenda/)  |
-
+| **OSCON** | 18-19 July   |   Portland OR, USA  |  Expo  | @raedah is attending |  Open Source Conference (OSCON) with a blockhain track. [Event Info](https://conferences.oreilly.com/oscon/oscon-or/public/schedule/topic/2584)  |
 
 
 
