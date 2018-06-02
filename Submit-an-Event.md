@@ -12,4 +12,4 @@ Copy the format below and [create a new issue](https://github.com/heyvj/decred-e
 * Estimated daily attendance:
 ```
 
-If you have a general question, send a message to @vj on Slack or create a new issue here.
+If you have a general question, [create a new issue](https://github.com/heyvj/decred-events/issues/new).
