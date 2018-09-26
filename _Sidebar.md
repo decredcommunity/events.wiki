@@ -6,3 +6,4 @@
 
 [Event Submission Template](https://github.com/heyvj/decred-events/wiki/Submit-an-Event)
 
+[Facilitating A Meetup Guidelines](https://github.com/heyvj/decred-events/wiki/Facilitating-A-Meetup-Guidelines)
